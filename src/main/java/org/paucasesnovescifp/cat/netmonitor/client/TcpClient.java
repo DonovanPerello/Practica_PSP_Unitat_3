@@ -1,4 +1,4 @@
 package org.paucasesnovescifp.cat.netmonitor.client;
 
-public class TcpServer {
+public class TcpClient {
 }

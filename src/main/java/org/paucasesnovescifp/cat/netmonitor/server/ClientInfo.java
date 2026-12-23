@@ -1,4 +1,4 @@
-package org.paucasesnovescifp.cat.netmonitor.client;
+package org.paucasesnovescifp.cat.netmonitor.server;
 
 import java.net.InetAddress;
 

@@ -1,4 +1,5 @@
 package org.paucasesnovescifp.cat.netmonitor.server;
 
-public class UdpNotificationListener {
+public class ClientHandler {
+
 }
