@@ -19,6 +19,9 @@ public class UdpBroadcaster {
     }
 
     public synchronized void enviarATots(String mensaje){
+        if (this.socketUdp == null || this.socketUdp.isClosed()) {
+            return;
+        }
 
         ClientRegistry rC = this.referenciaClientes;
 
